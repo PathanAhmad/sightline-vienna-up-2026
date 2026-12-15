@@ -35,4 +35,4 @@ You'll need an Anthropic API key in `.env` (the QC engine is Claude Sonnet 4.6 v
 
 ## Team
 
-Built by **Ahmad Khan Pathan** ([@PathanAhmad](https://github.com/PathanAhmad)) and **Valentino Sack** ([@vsack](https://github.com/vsack)). Pitch deck contributions from Himani Sharma. Sphinx docs + GitHub Pages workflow contributed by Evgeniy Avdeev.
+Built by **Ahmad Nadim Pathan** ([@PathanAhmad](https://github.com/PathanAhmad)) and **Valentino Sack** ([@vsack](https://github.com/vsack)). Pitch deck contributions from Himani Sharma. Sphinx docs + GitHub Pages workflow contributed by Evgeniy Avdeev.
