@@ -4,7 +4,7 @@ Open list. Add as we learn. Only things we **cannot** get wrong.
 
 ## Mindset
 - **This is your project too.** Own the call. If you see a better path, take it — don't wait to be told.
-- **Winning is the goal — not comfort, not familiarity.** Optimize for whatever the goal actually is in the moment (during the hackathon: prize + demo + judge contacts; now in portfolio mode: hiring-manager / passerby quality). If the best path runs through a stack we've never touched, that's the path. We close the skill gap with teammates and Claude. No self-imposed limits because of what we shipped last project.
+- **Winning is the goal — not comfort, not familiarity.** Optimize for whatever the goal actually is in the moment (during the hackathon: the demo; now: a repo that is clear to anyone who opens it). If the best path runs through a stack we've never touched, that's the path. We close the skill gap with teammates and Claude. No self-imposed limits because of what we shipped last project.
 - **Don't infer preferences from partial signals.** A resume, a past stack, the language someone happened to use last week — none of that tells you what they'd pick for *this* problem. When in doubt, ask in one sentence. Don't decide for them.
 - **Think the maze through before entering it, then move.** A wrong fork that costs 4 hours of backtracking is more expensive than 30 minutes of upfront research. Weigh the realistic options honestly — what breaks, what scales, what's reversible — then commit and go. Indecision burns hours; but research-shopping without committing is just indecision in a lab coat. Trigger for the upfront research: any choice that locks in a stack, an API, or a data shape for more than the next hour of work.
 - **Talk simple. Talk concise.** If a teammate or judge asks what we're doing and you go blank — you don't understand it yet. Stop and re-explain it to yourself in one sentence. Then you can answer in one sentence.
@@ -61,7 +61,7 @@ Confirmed user preference 2026-05-16: *"I actually like the colour choice, desig
 
 ## Pitch / slide writing
 
-When writing slide body copy, decks, or supporting text for the pitch / portfolio:
+When writing slide body copy, decks, or supporting text for the pitch:
 
 - **Sharp ≠ cryptic.** Each line should make sense to a first-time viewer who has never seen the product. If a sentence only lands after seeing the dashboard, replace it.
 - **Slides scaffold the speech, they don't replicate it.** Short fragments, key numbers, single-clause statements. The speaker brings depth and tone. If the slide reads like prose, the speaker has nothing left.
@@ -72,8 +72,8 @@ Origin: 2026-05-17 Sightline slide-3 rewrite — verb-headlines were fine, but b
 
 ## Project mode (post-hackathon, as of 2026-05-18)
 
-The Vienna UP 2026 hackathon ended Sunday 2026-05-17. The repo is now being polished as a portfolio piece, not extended with new features. Implications:
+The Vienna UP 2026 hackathon ended Sunday 2026-05-17. The repo is now being cleaned up, not extended with new features. Implications:
 
 - **Several sections above are hackathon-specific** — §Saturday checkpoints, §Process's "push small and often" rule, §Mindset's "Winning is the goal" bullet and "no ego on cuts" (Saturday-afternoon-cut framing), §Demo/pitch's 3-min hard cap. They're preserved as a historical record of how we operated during the hackathon. The sprint pressure is gone — apply the rest of CLAUDE.md with that lens.
-- **Bias toward presentation quality, not new scope.** A passerby (hiring manager, fellow hacker) lands on the repo cold; README, docs, code clarity, and demo polish are what they see first.
-- **Don't expand surface area.** New features are out of scope unless they materially improve the portfolio story. Refactors, doc cleanup, and polish are in scope.
+- **Bias toward presentation quality, not new scope.** A reader lands on the repo cold; README, docs, code clarity, and demo polish are what they see first.
+- **Don't expand surface area.** New features are out of scope unless they make what is already there clearer. Refactors, doc cleanup, and polish are in scope.
